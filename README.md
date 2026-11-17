@@ -10,13 +10,13 @@ I'm continuously developing my technical skills while exploring new ways to use 
 
 Technical Skills
 
-Languages & Frameworks
-
 - Python
 - JavaScript
 - HTML & CSS
 - Django
 - Next.js
+- React.js
+  
 
 Databases & Version Control
 
