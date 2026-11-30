@@ -21,6 +21,7 @@ Technical Skills
 Databases & Version Control
 
 - MongoDB
+- PostgreSQL
 - Git
 - GitHub
 
